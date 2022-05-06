@@ -1,5 +1,7 @@
 Nile, an Amazon clone, is an e-commerce store where people can purchase anything from books to electronics and have their items shipped anywhere from a couple of hours to a couple of days. 
 
+Homepage: [Niles](www.placeholder.com)
+
 ### 1. Hosting on Heroku (05/26/2022)
 
 ### 2. New account creation, login, and guest/demo login (05/16/2022, 2 days)
