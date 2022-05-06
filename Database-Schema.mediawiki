@@ -1,0 +1,155 @@
+Users
+
+{| class="wikitable" 
+|-
+! column name
+! data type
+! details
+|-
+| id
+| integer
+| not null, primary key
+|-
+| name
+| string
+| not null
+|-
+| email
+| string
+| not null, indexed, unique
+|-
+| password_digest
+| string
+| not null
+|-
+| session_token
+| string
+| not null
+|-
+| created_at
+| date and time
+| not null
+|-
+| updated_at
+| date and time
+| not null
+|}
+
+
+
+Products
+
+{| class="wikitable" 
+|-
+! column name
+! data type
+! details
+|-
+| id
+| integer
+| not null, primary key
+|-
+| name
+| string
+| not null
+|-
+| email
+| string
+| not null, indexed, unique
+|-
+| password_digest
+| string
+| not null
+|-
+| session_token
+| string
+| not null
+|-
+| created_at
+| date and time
+| not null
+|-
+| updated_at
+| date and time
+| not null
+|}
+
+
+
+Cart Items
+
+{| class="wikitable" 
+|-
+! column name
+! data type
+! details
+|-
+| id
+| integer
+| not null, primary key
+|-
+| name
+| string
+| not null
+|-
+| email
+| string
+| not null, indexed, unique
+|-
+| password_digest
+| string
+| not null
+|-
+| session_token
+| string
+| not null
+|-
+| created_at
+| date and time
+| not null
+|-
+| updated_at
+| date and time
+| not null
+|}
+
+
+
+Reviews
+
+{| class="wikitable" 
+|-
+! column name
+! data type
+! details
+|-
+| id
+| integer
+| not null, primary key
+|-
+| name
+| string
+| not null
+|-
+| email
+| string
+| not null, indexed, unique
+|-
+| password_digest
+| string
+| not null
+|-
+| session_token
+| string
+| not null
+|-
+| created_at
+| date and time
+| not null
+|-
+| updated_at
+| date and time
+| not null
+|}
+
+
