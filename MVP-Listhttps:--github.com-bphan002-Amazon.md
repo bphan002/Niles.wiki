@@ -21,7 +21,7 @@ Homepage: [Niles](www.placeholder.com)
 
 ### 6. Search Products (05/24/2022, 2 days)
 * Users can search for Products using the search bar or by selecting a category from the category bar
-
+* Search suggestions will appear as you are typing
 
 ### 7. Shopping Cart (05/26/2022, 2 days)
 * Users can add items to their cart and view all of the items they selected when clicking on the cart image
