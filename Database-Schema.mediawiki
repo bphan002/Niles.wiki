@@ -49,20 +49,24 @@ Products
 | integer
 | not null, primary key
 |-
-| name
+| title
 | string
+| not null, indexed
+|-
+| bullet
+| text
 | not null
 |-
-| email
-| string
-| not null, indexed, unique
+| description
+| text
+| not null, limit: 300 chars
 |-
-| password_digest
-| string
+| price
+| float
 | not null
 |-
-| session_token
-| string
+| quantity
+| integer
 | not null
 |-
 | created_at
@@ -73,7 +77,6 @@ Products
 | datetime
 | not null
 |}
-
 
 
 Cart Items
@@ -88,20 +91,16 @@ Cart Items
 | integer
 | not null, primary key
 |-
-| title
-| string
-| not null, indexed
-|-
-| description
-| text
-| not null, limit: 300 chars
-|-
-| price
-| float
+| quantity
+| integer
 | not null
 |-
-| session_token
-| string
+| product_id
+| integer
+| not null, indexed, foreign key
+|-
+| user_id, indexed, foreign key
+| integer
 | not null
 |-
 | created_at
