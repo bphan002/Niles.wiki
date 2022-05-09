@@ -99,9 +99,9 @@ Cart Items
 | integer
 | not null, indexed, foreign key
 |-
-| user_id, indexed, foreign key
+| user_id
 | integer
-| not null
+| not null, indexed, foreign key
 |-
 | created_at
 | datetime
@@ -126,13 +126,13 @@ Reviews
 | integer
 | not null, primary key, unique
 |-
-| user_id
+| user_id, indexed, foreign_key
 | integer
 | not null
 |-
 | product_id
 | integer
-| not null
+| not null, indexed, foreign_key
 |-
 | rating
 | integer
