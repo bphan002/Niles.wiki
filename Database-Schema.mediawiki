@@ -27,11 +27,11 @@ Users
 | not null
 |-
 | created_at
-| date and time
+| datetime
 | not null
 |-
 | updated_at
-| date and time
+| datetime
 | not null
 |}
 
@@ -66,11 +66,11 @@ Products
 | not null
 |-
 | created_at
-| date and time
+| datetime
 | not null
 |-
 | updated_at
-| date and time
+| datetime
 | not null
 |}
 
@@ -105,11 +105,11 @@ Cart Items
 | not null
 |-
 | created_at
-| date and time
+| datetime
 | not null
 |-
 | updated_at
-| date and time
+| datetime
 | not null
 |}
 
@@ -144,10 +144,10 @@ Reviews
 | not null
 |-
 | created_at
-| date and time
+| datetime
 | not null
 |-
 | updated_at
-| date and time
-| 
+| datetime
+| not null
 |}
