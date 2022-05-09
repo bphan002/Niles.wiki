@@ -126,13 +126,13 @@ Reviews
 | integer
 | not null, primary key, unique
 |-
-| user_id, indexed, foreign_key
+| user_id
 | integer
-| not null
+| not null, foreign_key
 |-
 | product_id
 | integer
-| not null, indexed, foreign_key
+| not null, foreign_key
 |-
 | rating
 | integer
