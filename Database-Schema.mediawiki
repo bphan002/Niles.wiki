@@ -88,16 +88,16 @@ Cart Items
 | integer
 | not null, primary key
 |-
-| name
+| title
 | string
-| not null
+| not null, indexed
 |-
-| email
-| string
-| not null, indexed, unique
+| description
+| text
+| not null, limit: 300 chars
 |-
-| password_digest
-| string
+| price
+| float
 | not null
 |-
 | session_token
@@ -125,22 +125,22 @@ Reviews
 |-
 | id
 | integer
-| not null, primary key
+| not null, primary key, unique
 |-
-| name
-| string
+| user_id
+| integer
 | not null
 |-
-| email
-| string
-| not null, indexed, unique
-|-
-| password_digest
-| string
+| product_id
+| integer
 | not null
 |-
-| session_token
-| string
+| rating
+| integer
+| not null
+|-
+| comment
+| text
 | not null
 |-
 | created_at
@@ -149,7 +149,5 @@ Reviews
 |-
 | updated_at
 | date and time
-| not null
+| 
 |}
-
-
