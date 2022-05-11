@@ -1,1 +1,0 @@
-Welcome to Niles! An Amazon webpage clone that mirrors several functionalities of the Amazon webpage.
