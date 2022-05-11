@@ -79,7 +79,7 @@ Products
 |}
 
 
-Cart
+Cart Items
 
 {| class="wikitable" 
 |-
