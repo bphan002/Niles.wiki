@@ -5,7 +5,6 @@ GET `/` StaticPagesController#root
 # API Routes
 
 ### Users
-<br>
 GET `/api/users/:id` - returns the user information
 <br>
 POST `/api/users` - sign Up
