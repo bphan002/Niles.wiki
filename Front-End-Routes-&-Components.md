@@ -1,41 +1,32 @@
 # FrontEnd Routes
 
-/
-<br>
-Root
+`/` Root
 
 
-/login
-<br>
+`/login`
 SessionForm
 
 
-/signup
-<br>
+`/signup`
 SessionForm
 
 
-/products
-<br>
+`/products`
 ProductsIndex
 
 
-/products/:id
-<br>
+`/products/:id`
 ProductShow
 
 
-/cart
-<br>
+`/cart`
 Cart
 
 
-/reviews/new
-<br>
+`/reviews/new`
 ReviewsForm
 
 
-/reviews/:id/edit
-<br>
+`/reviews/:id/edit`
 ReviewsForm
 
