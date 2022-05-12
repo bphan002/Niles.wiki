@@ -23,11 +23,11 @@ entities: {
             title: "Fidget Activity Mat",
             bulllet: 
                 [
-                    "bullet1", 
-                    "bullet2",
-                    "bullet3", 
-                    "bullet4", 
-                    "bullet5"
+                    "designed to give better mobility", 
+                    "soft and warm",
+                    "unique design", 
+                    "perfect gift idea for people with dementia", 
+                    "bright colors and several activity"
                 ],
             description: "This should be no more than 300 characters long",
             price: 45.00,
