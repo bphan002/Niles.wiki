@@ -17,7 +17,8 @@ Homepage: [Niles](www.placeholder.com)
 
 ### 4. Reviews (05/20/2022, 2 days)
 * Users can leave a review on any product listing
-* Users can view/edit/update/delete their reviews 
+* Users has CRUD operations view/edit/update/delete their reviews
+ 
 
 ### 6. Search Products (05/24/2022, 2 days)
 * Users can search for Products using the search bar or by selecting a category from the category bar
