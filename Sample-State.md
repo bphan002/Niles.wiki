@@ -97,6 +97,17 @@ entities: {
             rating: 1.3,
             comment: "This product broke after 1 use.  I would not recommend this product to anyone",
         },
+    },
+    ui: {
+        loading: true/false
+    },
+    errors: {
+        login: ["Incorrect credentials"],
+        reviewSubmit: ["Please enter a valid review"],
+        signup: ["Please try again, invalid username/password"]
+    },
+    session: { 
+        currentUser: 1
     }
 }
 ```
