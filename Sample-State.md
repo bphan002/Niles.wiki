@@ -34,7 +34,7 @@ entities: {
             quantity: 50 
         },
         2: {
-            id: 1,
+            id: 2,
             title: "Pour Over Coffee Filter Steel",
             bulllet: 
                 [
@@ -46,7 +46,7 @@ entities: {
             quantity: 12 
         },
         3: {
-            id: 1,
+            id: 3,
             title: "Sora from Kingdom Hearts Action Figure",
             bulllet: 
                 [
