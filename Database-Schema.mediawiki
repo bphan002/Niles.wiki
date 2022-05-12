@@ -1,4 +1,4 @@
-Users
+users
 
 {| class="wikitable" 
 |-
@@ -37,7 +37,7 @@ Users
 
 
 
-Products
+products
 
 {| class="wikitable" 
 |-
@@ -79,7 +79,7 @@ Products
 |}
 
 
-Cart Items
+cart_items
 
 {| class="wikitable" 
 |-
@@ -114,7 +114,7 @@ Cart Items
 
 
 
-Reviews
+reviews
 
 {| class="wikitable" 
 |-
