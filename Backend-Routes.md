@@ -2,7 +2,7 @@
 
 GET `/` StaticPagesController#root
 
-# API Routes
+# API Endpoints
 
 ### `Users`
 GET `/api/users/:id` - returns the user information
