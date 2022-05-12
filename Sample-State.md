@@ -29,7 +29,7 @@ entities: {
                     "bullet4", 
                     "bullet5"
                 ],
-            description: "This should be nore more than 300 characters long",
+            description: "This should be no more than 300 characters long",
             price: 45.00,
             quantity: 50 
         },
@@ -61,7 +61,7 @@ entities: {
             quantity: 2 
         },
     },
-    cart_items: {
+    cartItems: {
         1: {
             quantity: 3,
             product_id: 1,
@@ -80,20 +80,20 @@ entities: {
     },
     reviews: {
         1: {
-            user_id: 1,
-            product_id: 2,
+            userId: 1,
+            productId: 2,
             rating: 4.5,
             comment: "This is the best item I've sever used.  I would give it a 10 if I could",
         },
         1: {
-            user_id: 2,
-            product_id: 6,
+            userId: 2,
+            productId: 6,
             rating: 3,
             comment: "Product did its job, but it was a bit on the pricier side"
         },
         1: {
-            user_id: 5,
-            product_id: 10,
+            userId: 5,
+            productId: 10,
             rating: 1.3,
             comment: "This product broke after 1 use.  I would not recommend this product to anyone",
         },
