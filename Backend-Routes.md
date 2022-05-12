@@ -14,7 +14,7 @@ GET `/api/products/searchresult` - returns search result
 <br>
 GET `/api/products/:id` - returns a specific product
 
-### `Cart`
+### `Cart Items`
 POST `/api/cart/` - add item to cart
 <br>
 PATCH `/api/cart/:id` - update item to cart
