@@ -21,7 +21,7 @@ entities: {
         1: {
             id: 1,
             title: "Fidget Activity Mat",
-            bullet: 
+            bullets: 
                 [
                     "designed to give better mobility", 
                     "soft and warm",
@@ -36,7 +36,7 @@ entities: {
         2: {
             id: 2,
             title: "Pour Over Coffee Filter Steel",
-            bullet: 
+            bullets: 
                 [
                     "Made out of stainless steel", 
                     "No filter paper needed",
@@ -48,7 +48,7 @@ entities: {
         3: {
             id: 3,
             title: "Sora from Kingdom Hearts Action Figure",
-            bullet: 
+            bullets: 
                 [
                     "Comes with the keyblade", 
                     "Not suitable for children under 3",
