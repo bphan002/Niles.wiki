@@ -81,6 +81,8 @@
 | not null
 |}
 
+*has_many reviews
+
 
 <h2>cart_items</h2>
 
@@ -114,6 +116,10 @@
 | datetime
 | not null
 |}
+
+*belongs_to user
+*belongs_to product
+
 
 
 
@@ -153,3 +159,6 @@
 | datetime
 | not null
 |}
+
+*belongs_to user
+*belongs_to product
