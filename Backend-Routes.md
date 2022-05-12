@@ -1,4 +1,4 @@
-## users
+```users```
 <br>
 GET /api/users/:id - returns the user information
 <br>
