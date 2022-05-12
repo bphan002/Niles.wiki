@@ -21,7 +21,7 @@ entities: {
         1: {
             id: 1,
             title: "Fidget Activity Mat",
-            bulllet: 
+            bullet: 
                 [
                     "designed to give better mobility", 
                     "soft and warm",
