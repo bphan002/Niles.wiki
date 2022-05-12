@@ -4,7 +4,7 @@ GET /api/users/:id - returns the user information
 <br>
 POST /api/users - sign Up
 
-## products
+``products``
 <br>
 GET /api/products/searchresult - returns search result
 <br>
