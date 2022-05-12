@@ -5,14 +5,14 @@ GET `/` StaticPagesController#root
 # API Endpoints
 
 ### `Users`
-GET `/api/users/:id` - returns the user information
+`GET /api/users/:id` - returns the user information
 <br>
-POST `/api/users` - sign Up
+`POST /api/users` - sign Up
 
 ### `Products`
-GET `/api/products/searchresult` - returns search result
+`GET /api/products/searchresult` - returns search result
 <br>
-GET `/api/products/:id` - returns a specific product
+`GET /api/products/:id` - returns a specific product
 
 ### `Cart Items`
 POST `/api/cart/` - add item to cart
@@ -22,13 +22,13 @@ PATCH `/api/cart/:id` - update item to cart
 DELETE `/api/cart/:id` - remove item from cart
 
 ### `Reviews`
-POST `/api/reviews/:id` - submit a review
+`POST /api/reviews/:id` - submit a review
 <br>
-PATCH `/api/reviews/:id` - update a review
+`PATCH /api/reviews/:id` - update a review
 <br>
-DELETE `/api/reviews/:id` - edit a review
+`DELETE /api/reviews/:id` - edit a review
 
 ### `Sessions`
-POST `/api/session/` logs in user
+`POST /api/session/` logs in user
 <br>
-DELETE `/api/session/` logs out user
+`DELETE /api/session/` logs out user
