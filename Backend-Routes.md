@@ -15,11 +15,11 @@ GET `/` StaticPagesController#root
 `GET /api/products/:id` - returns a specific product
 
 ### `Cart Items`
-POST `/api/cart/` - add item to cart
+`POST /api/cart/` - add item to cart
 <br>
-PATCH `/api/cart/:id` - update item to cart
+`PATCH /api/cart/:id` - update item to cart
 <br>
-DELETE `/api/cart/:id` - remove item from cart
+`DELETE /api/cart/:id` - remove item from cart
 
 ### `Reviews`
 `POST /api/reviews/:id` - submit a review
