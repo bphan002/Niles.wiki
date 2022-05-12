@@ -1,4 +1,4 @@
-users
+<h2>users</h2>
 
 {| class="wikitable" 
 |-
@@ -34,10 +34,13 @@ users
 | datetime
 | not null
 |}
+*has_many products
+*has_one cart
+*has_many comments
 
 
 
-products
+<h2>products</h2>
 
 {| class="wikitable" 
 |-
@@ -79,7 +82,7 @@ products
 |}
 
 
-cart_items
+<h2>cart_items</h2>
 
 {| class="wikitable" 
 |-
@@ -114,7 +117,7 @@ cart_items
 
 
 
-reviews
+<h2>reviews</h2>
 
 {| class="wikitable" 
 |-
