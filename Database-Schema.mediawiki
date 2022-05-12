@@ -36,7 +36,7 @@
 |}
 *has_many products
 *has_one cart
-*has_many comments
+*has_many reviews
 
 
 
