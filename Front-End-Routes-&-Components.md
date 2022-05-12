@@ -20,7 +20,7 @@ ProductShow
 
 
 `/cart`
-Cart
+cart_items
 
 
 `/reviews/new`
