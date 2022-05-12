@@ -83,7 +83,7 @@ entities: {
             userId: 1,
             productId: 2,
             rating: 4.5,
-            comment: "This is the best item I've sever used.  I would give it a 10 if I could",
+            comment: "This is the best item I've ever used.  I would give it a 10 if I could",
         },
         2: {
             userId: 2,
