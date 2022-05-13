@@ -11,6 +11,9 @@ SessionForm
 SessionForm
 
 
+`/categories/:id`
+CategoriesShow
+
 `/products`
 ProductsIndex
 
