@@ -1,6 +1,6 @@
 # FrontEnd Routes
 
-`/` Root
+`/` Splash
 
 
 `/login`
@@ -23,13 +23,13 @@ ProductShow
 
 
 `/cart`
-cart_items
+CartItemsShow
 
 
 `/reviews/new`
-ReviewsForm
+CreateReviewsFormContainer
 
 
 `/reviews/:id/edit`
-ReviewsForm
+EditReviewsFormContainer
 
