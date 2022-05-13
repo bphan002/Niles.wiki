@@ -11,7 +11,7 @@ GET `/` StaticPagesController#root
 
 
 ### `categories`
-`GET /api/categories/index - returns all categories
+`GET /api/categories/index` - returns all categories
 <br>
 `GET /api/categories/:id` -returns a specific category page
 
