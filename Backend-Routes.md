@@ -16,7 +16,8 @@ GET `/` StaticPagesController#root
 `GET /api/categories/:id` -returns a specific category page
 
 ### `products`
-`GET /api/products/ - returns all products
+`GET /api/products/` - returns all products
+<br>
 `GET /api/products/searchresult` - returns search result
 <br>
 `GET /api/products/:id` - returns a specific product and review
