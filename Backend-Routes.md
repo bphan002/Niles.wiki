@@ -11,14 +11,15 @@ GET `/` StaticPagesController#root
 
 
 ### `categories`
-`GET /api/categories/index` - returns all categories
+`GET /api/categories/` - returns all categories
 <br>
 `GET /api/categories/:id` -returns a specific category page
 
 ### `products`
+`GET /api/products/ - returns all products
 `GET /api/products/searchresult` - returns search result
 <br>
-`GET /api/products/:id` - returns a specific product
+`GET /api/products/:id` - returns a specific product and review
 
 ### `cart_items`
 `GET /api/cart_items/` - view a cart
@@ -30,7 +31,6 @@ GET `/` StaticPagesController#root
 `DELETE /api/cart_items/:id` - remove item from cart
 
 ### `reviews`
-`GET /api/products/:id` - view a review
 <br>
 `POST /api/reviews/:id` - submit a review
 <br>
