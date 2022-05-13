@@ -116,10 +116,10 @@
 | not null
 |}
 
-
-
-
-
+*product_id references product
+*user_id references user
+*belongs_to products
+*belongs_to user
 <h2>reviews</h2>
 
 {| class="wikitable" 
@@ -156,6 +156,7 @@
 | datetime
 | not null
 |}
-
+*user_id references user
+*product_id references product
 *belongs_to user
 *belongs_to product
