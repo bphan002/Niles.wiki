@@ -9,6 +9,10 @@ GET `/` StaticPagesController#root
 <br>
 `POST /api/users` - sign Up
 
+
+### `categories`
+`GET /api/categories/:id` -returns a specific category page
+
 ### `products`
 `GET /api/products/searchresult` - returns search result
 <br>
