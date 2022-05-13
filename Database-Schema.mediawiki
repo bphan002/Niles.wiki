@@ -37,6 +37,22 @@
 *has_many reviews
 *has_many cart_items
 
+<h2>categories</h2>
+
+{| class="wikitable" 
+|-
+! column name
+! data type
+! details
+|-
+| id
+| integer
+| not null, primary key
+|-
+| name
+| string
+| not null, indexed
+|-
 
 <h2>products</h2>
 
@@ -160,3 +176,6 @@
 *product_id references product
 *belongs_to user
 *belongs_to product
+
+
+
