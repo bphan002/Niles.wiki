@@ -17,11 +17,25 @@ entities: {
             email: "mysteryman@yahoo.com",
         },
     },
+    categories: {
+        1: {
+            id: 1,
+            name: 'Home and Furniture',
+        },
+        2: {
+            id:2,
+            name: 'Snacks and Grocery',
+        },
+        3: {
+            id:3,
+            name: 'Toys'
+        }
+    },
     products: {
         1: {
             id: 1,
             title: "Fidget Activity Mat",
-            bullets: 
+            bulllet: 
                 [
                     "designed to give better mobility", 
                     "soft and warm",
@@ -36,7 +50,7 @@ entities: {
         2: {
             id: 2,
             title: "Pour Over Coffee Filter Steel",
-            bullets: 
+            bulllet: 
                 [
                     "Made out of stainless steel", 
                     "No filter paper needed",
@@ -48,7 +62,7 @@ entities: {
         3: {
             id: 3,
             title: "Sora from Kingdom Hearts Action Figure",
-            bullets: 
+            bulllet: 
                 [
                     "Comes with the keyblade", 
                     "Not suitable for children under 3",
@@ -83,7 +97,7 @@ entities: {
             userId: 1,
             productId: 2,
             rating: 4.5,
-            comment: "This is the best item I've ever used.  I would give it a 10 if I could",
+            comment: "This is the best item I've sever used.  I would give it a 10 if I could",
         },
         2: {
             userId: 2,
