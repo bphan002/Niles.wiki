@@ -24,7 +24,7 @@
 |-
 | session_token
 | string
-| not null
+| not null, indexed, unique
 |-
 | created_at
 | datetime
