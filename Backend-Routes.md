@@ -32,7 +32,7 @@ GET `/` StaticPagesController#root
 `DELETE /api/cart_items/:id` - remove item from cart
 
 ### `reviews`
-`POST /api/reviews/:id` - submit a review
+`POST /api/reviews/` - submit a review
 <br>
 `PATCH /api/reviews/:id` - update a review
 <br>
