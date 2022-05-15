@@ -12,7 +12,7 @@
 |-
 | name
 | string
-| not null
+| not null, indexed, unique
 |-
 | email
 | string
