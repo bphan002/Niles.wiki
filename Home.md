@@ -1,6 +1,6 @@
 Welcome to the Niles wiki!
 
-[Niles](www.heroku.com/Niles)
+[Niles](https://niles-app-academy.herokuapp.com/#/)
 
 * [MVP List](https://github.com/bphan002/Amazon/wiki/MVP-List)
 * [Database Schema](https://github.com/bphan002/Amazon/wiki/Database-Schema)
