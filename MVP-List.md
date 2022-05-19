@@ -13,7 +13,7 @@ Homepage: [Niles](www.placeholder.com)
 ### 3. Product Listings (05/18/2022, 2 days)
 * Users can view a product page by clicking on a product image
 * Users can scroll through different images of the product 
-* Users can see product description, bullet details, price, and variations if applicable
+* Users can see product description, bullet details, price
 
 ### 4. Reviews (05/20/2022, 2 days)
 * Users can leave a review on any product listing
