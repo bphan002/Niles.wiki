@@ -20,13 +20,13 @@ Homepage: [Niles](www.placeholder.com)
 * Users has CRUD operations view/edit/update/delete their reviews
  
 
-### 6. Search Products (05/24/2022, 2 days)
+### 5. Search Products (05/24/2022, 2 days)
 * Users can search for Products using the search bar or by selecting a category from the category bar
 * Search suggestions will appear as you are typing
 
-### 7. Shopping Cart (05/26/2022, 2 days)
+### 6. Shopping Cart (05/26/2022, 2 days)
 * Users can add items to their cart and view all of the items they selected when clicking on the cart image
 * Users can remove items from their cart
 * Users can view the total cost of their current shopping cart
 
-### 8 Production README (05/27/22, 1 day)
+### 7 Production README (05/27/22, 1 day)
